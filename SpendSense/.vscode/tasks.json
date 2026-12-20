@@ -1,0 +1,7 @@
+{
+ "version":"2.0.0",
+ "tasks":[
+  {"label":"SpendSense - Launch","type":"process","command":"java","args":["-jar","SpendSense.jar"],"group":{"kind":"build","isDefault":true},"problemMatcher":[]},
+  {"label":"SpendSense - Smoke tests","type":"process","command":"python","args":["tests/smoke.py"],"problemMatcher":[]}
+ ]
+}

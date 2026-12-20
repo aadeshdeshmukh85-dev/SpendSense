@@ -1,0 +1,9 @@
+data/
+runtime/
+.venv/
+target/
+node_modules/
+__pycache__/
+*.log
+*.jar
+.env
